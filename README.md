@@ -15,7 +15,7 @@
 <p>
   <img alt="LLaMA2" src="https://img.shields.io/badge/LLaMA2-code%20reading-0f766e?style=for-the-badge">
   <img alt="Focus" src="https://img.shields.io/badge/Focus-shape%20tracing-c2412d?style=for-the-badge">
-  <img alt="Pages" src="https://img.shields.io/badge/GitHub%20Pages-ready-a16207?style=for-the-badge">
+  <img alt="Pages" src="https://img.shields.io/badge/GitHub%20Pages-main%20%2F%20root-a16207?style=for-the-badge">
 </p>
 
 </div>
@@ -32,7 +32,7 @@
 
 ## 在线阅读
 
-仓库已经准备好 GitHub Pages 工作流。推送到 `main` 后，Actions 会部署根目录里的 `index.html`。
+仓库已经把网页入口放在根目录 `index.html`。开启 GitHub Pages 后，仓库根地址会直接展示这份学习笔记。
 
 访问地址：
 
@@ -40,13 +40,14 @@
 https://blzw23.github.io/LLama2-basic-code/
 ```
 
-如果第一次打开是 404，去仓库页面执行一次：
+第一次需要在仓库页面执行一次：
 
 1. 打开 `Settings`。
 2. 进入 `Pages`。
-3. 在 `Build and deployment` 中选择 `Source: GitHub Actions`。
-4. 回到 `Actions`，等待 `Deploy GitHub Pages` 变绿。
-5. 再打开上面的 Pages 地址。
+3. 在 `Build and deployment` 中选择 `Source: Deploy from a branch`。
+4. `Branch` 选择 `main`，目录选择 `/ (root)`。
+5. 点 `Save`，等待 GitHub 显示 `Your site is live`。
+6. 再打开上面的 Pages 地址。
 
 ## 阅读路线
 
@@ -76,7 +77,6 @@ flowchart LR
 ├── index.html                     # GitHub Pages 入口，干净网页阅读版
 ├── notes/
 │   └── llama-source-reading.md    # 可维护的 Markdown 笔记
-├── .github/workflows/pages.yml    # 自动部署 GitHub Pages
 ├── .nojekyll                      # 避免 Jekyll 处理静态文件
 └── README.md                      # 项目入口说明
 ```
