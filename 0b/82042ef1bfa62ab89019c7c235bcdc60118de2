@@ -1,0 +1,30 @@
+README.md
+  s_43e5beb6262b95::t_e9a25ef20fab80 1-104
+index.html
+  s_43e5beb6262b95::t_014dde2deadf0d 1-991
+.github/workflows/pages.yml
+  s_43e5beb6262b95::t_e9a25ef20fab80 1-38
+.nojekyll
+  s_43e5beb6262b95::t_e9a25ef20fab80 1
+notes/llama-source-reading.md
+  s_43e5beb6262b95::t_014dde2deadf0d 1-241,243-905,907-928
+  s_43e5beb6262b95::t_c579a983ba6350 242,906
+.gitignore
+  s_43e5beb6262b95::t_e9a25ef20fab80 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.28-trip",
+  "base_commit_sha": "0b82042ef1bfa62ab89019c7c235bcdc60118de2",
+  "prompts": {},
+  "sessions": {
+    "s_43e5beb6262b95": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f35dc-574b-7461-9fa2-b8c50e932530",
+        "model": "gpt-5.5"
+      },
+      "human_author": "Blzw23 <Blzw23@users.noreply.github.com>"
+    }
+  }
+}
