@@ -1,0 +1,19 @@
+README.md
+  s_43e5beb6262b95::t_9e0a7290c638ff 18,35,43,47-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.28-trip",
+  "base_commit_sha": "878ac4dc1c858e6edd3bc549f6d562a6c891709d",
+  "prompts": {},
+  "sessions": {
+    "s_43e5beb6262b95": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f35dc-574b-7461-9fa2-b8c50e932530",
+        "model": "gpt-5.5"
+      },
+      "human_author": "Blzw23 <Blzw23@users.noreply.github.com>"
+    }
+  }
+}
